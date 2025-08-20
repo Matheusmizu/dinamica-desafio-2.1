@@ -1,0 +1,14 @@
+C:\Projetos\DinamicaDesafioGFT\bin\Debug\net8.0\DinamicaDesafioGFT.exe
+C:\Projetos\DinamicaDesafioGFT\bin\Debug\net8.0\DinamicaDesafioGFT.deps.json
+C:\Projetos\DinamicaDesafioGFT\bin\Debug\net8.0\DinamicaDesafioGFT.runtimeconfig.json
+C:\Projetos\DinamicaDesafioGFT\bin\Debug\net8.0\DinamicaDesafioGFT.dll
+C:\Projetos\DinamicaDesafioGFT\bin\Debug\net8.0\DinamicaDesafioGFT.pdb
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\DinamicaDesafioGFT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\DinamicaDesafioGFT.AssemblyInfoInputs.cache
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\DinamicaDesafioGFT.AssemblyInfo.cs
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\DinamicaDesafioGFT.csproj.CoreCompileInputs.cache
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\DinamicaDesafioGFT.dll
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\refint\DinamicaDesafioGFT.dll
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\DinamicaDesafioGFT.pdb
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\DinamicaDesafioGFT.genruntimeconfig.cache
+C:\Projetos\DinamicaDesafioGFT\obj\Debug\net8.0\ref\DinamicaDesafioGFT.dll
