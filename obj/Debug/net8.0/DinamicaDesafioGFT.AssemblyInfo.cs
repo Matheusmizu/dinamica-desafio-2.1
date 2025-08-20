@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DinamicaDesafioGFT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b2556adf476e3a52d9fd080469ab432389d540d")]
 [assembly: System.Reflection.AssemblyProductAttribute("DinamicaDesafioGFT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DinamicaDesafioGFT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
